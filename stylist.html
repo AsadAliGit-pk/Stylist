@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Stylists</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="assists/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+     <link rel="icon" href="assists/images/favi.png" type="favi/png">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-charcoal sticky-top shadow-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold fs-5" href="index.html">Stylist Studio</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav m-auto mb-2 mb-lg-0 gap-lg-4 Itemss">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="stylist.html">Stylists</a></li>
+                    <li class="nav-item"><a class="nav-link" href="collections.html">Collections</a></li>
+                    <li class="nav-item"><a class="nav-link" href="compare.html">Product Compare</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+
+                <form class="d-flex" onsubmit="return false">
+                    <input id="searchBox" class="form-control me-2 rounded-pill border-warning" type="search"
+                        placeholder="Search Style...">
+                    <button class="btn btn-outline-light px-4" type="button">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <div class="stylist-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold">Meet Our Expert Stylists</h1>
+                    <p class="lead">Connect with professional fashion stylists who will help you discover your unique
+                        style and personality</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="profile-section mt-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title mb-3">Our Fashion Experts</h2>
+                    <p class="text-muted">Each stylist specializes in different fashion domains</p>
+                </div>
+            </div>
+            <div class="row justify-content-center" id="usercard">
+            </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4" id="footerbar">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5><i class="fas fa-palette text-gradient me-2"></i>StylistStudio</h5>
+                    <p class="small">
+                        Personalized fashion styling platform connecting users with professional stylists.
+                    </p>
+                </div>
+
+                <div class="col-md-4">
+                    <h6>Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+                        <li><a href="stylist.html" class="text-light text-decoration-none">Stylists</a></li>
+                        <li><a href="collections.html" class="text-light text-decoration-none">Collections</a></li>
+                        <li><a href="compare.html" class="text-light text-decoration-none">Compare</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h6>Contact Info</h6>
+                    <p class="small mb-1">
+                        <i class="fas fa-map-marker-alt me-2"></i>Aptech, Metro Star Gate
+                    </p>
+                    <p class="small mb-1">
+                        <i class="fas fa-phone me-2"></i>+(92)3170119863
+                    </p>
+                    <p class="small mb-1">
+                        <i class="fas fa-envelope me-2"></i>onlyali000@gmail
+                    </p>
+                </div>
+            </div>
+
+            <hr class="bg-light my-3">
+
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="small mb-0">&copy; 2026 StylistStudio. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="small mb-0"></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <script>
+        var CardData = [
+            {
+                Tittle: "Aaradhya",
+                Description: "Specializes in red carpet looks and luxury with 10+ years experience.",
+                CardImage: "assists/images/Card.jpg",
+            },
+            {
+                Tittle: "Ramesh",
+                Description: "Expert in contemporary men's fashion and business attire styling.",
+                CardImage: "assists/images/11434205.png",
+            },
+            {
+                Tittle: "Saanvi",
+                Description: "Specializes in blending traditional and contemporary fashion styles.",
+                CardImage: "assists/images/Card.jpg",
+            }
+        ];
+
+        var cardContainer = document.getElementById("usercard");
+        cardContainer.innerHTML = "";
+
+        for (var i = 0; i < CardData.length; i++) {
+            cardContainer.innerHTML += `
+        <div class="col-md-4 mb-4">
+            <div class="card" style="width: 18rem;">
+                <img src="${CardData[i].CardImage}" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">${CardData[i].Tittle}</h5>
+                    <p class="card-text">${CardData[i].Description}</p>
+                  
+                </div>
+            </div>
+        </div>
+    `;
+        }
+    </script>
+
+</body>
+
+</html>
